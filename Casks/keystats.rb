@@ -1,6 +1,6 @@
 cask "keystats" do
-  version "1.56"
-  sha256 "6df4c181b8fc7013ba0c115349b279806bb5b31a9e71698f4a27a19ca215c6f8"  # TODO: Will be auto-updated by GitHub Actions on first release
+  version "1.57"
+  sha256 "f2871b02b56399f54b9c61570158ec850a6f94f3a0965e823f5eeed34813a39f"  # TODO: Will be auto-updated by GitHub Actions on first release
 
   url "https://github.com/debugtheworldbot/keyStats/releases/download/v#{version}/KeyStats.dmg"
   name "KeyStats"
